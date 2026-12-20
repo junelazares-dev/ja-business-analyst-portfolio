@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Junel Azares — Personal Portfolio
 
 A modern, premium personal portfolio for **Junel Azares** (Business Analyst Intern at Tidewrk, LLC. · 4th Year BS Computer Science, Sorsogon State University).
